@@ -1,0 +1,17 @@
+
+ ***********Datatypes categories**********
+ * 1. Primitive types
+ *      Number
+ *      String
+ *      Boolean
+ *      Undefined
+ *      Null
+ *      BigInt
+ *      Symbol
+ * 2. Object types
+ * 3. Special types
+ * 4. Advanced types
+ * 5. Function types
+ *
+
+
